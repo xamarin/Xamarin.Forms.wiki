@@ -1,5 +1,13 @@
 # Xamarin.Forms RFE Template #
 
+- [ ] Approved
+- [ ] Implementation Began
+- [ ] QA Signoff
+- [ ] Shared with Xamarin
+- [ ] Shared with Public
+- [ ] Preview Shipped
+- [ ] Shipped
+
 ## Planning Phase ##
 
 **Contributors to RFE**
