@@ -4,4 +4,4 @@ You will need to complete a Contribution License Agreement before your pull requ
 
 # Contributing Code #
 
-- [RFE Template](https://github.com/xamarin/Xamarin.Forms/wiki/Xamarin.Forms-RFE-Template)
+- See [Xamarin Evolution](https://github.com/xamarin/xamarin-evolution) for proposing new ideas and enhancements to Xamarin.Forms.
