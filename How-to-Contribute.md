@@ -1,3 +1,5 @@
+Check out [A Beginner's Guide for Contributing to Xamarin.Forms](https://blog.xamarin.com/beginners-guide-contributing-xamarin-forms/).
+
 ## Prerequisite
 
 You will need to complete a Contribution License Agreement before any pull request can be accepted. Complete the CLA at https://cla2.dotnetfoundation.org/.
