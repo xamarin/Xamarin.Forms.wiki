@@ -1,5 +1,3 @@
-# Submitting Bug Reports
-
 If you think you've found a bug to report, before doing anything else you should check [Bugzilla](https://bugzilla.xamarin.com/) to see if an issue has already been filed! This can help reduce the number of duplicate reports.
 
 If you're ready to submit a new report, taking the following steps helps expedite the bug triage process:
