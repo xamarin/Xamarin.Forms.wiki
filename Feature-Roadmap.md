@@ -56,4 +56,4 @@ Bug Fixes and Quality improvements - [Project Board](https://github.com/xamarin/
 Check out [our guide on submitting proposals](https://github.com/xamarin/Xamarin.Forms/blob/master/CONTRIBUTING.md).
 
 ## Discussion
-Please join the discussion by [visiting the Roadmap forum thread](https://forums.xamarin.com/discussion/85747/xamarin-forms-feature-roadmap/p1).
+Please join the discussion by [visiting the Roadmap forum thread](https://forums.xamarin.com/discussion/85747/xamarin-forms-feature-roadmap/).
