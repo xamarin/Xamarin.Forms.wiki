@@ -3,13 +3,12 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > **Disclaimer**
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 ## vCurrent (Q1 2017 - vNext)
-----------
 
 Bug Fixes and Quality improvements - [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/4)
 
 
 ## vNext (Q1 2018 Pre-Release - Q2 2018 Stable)
-----------
+
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
 | Accessibility Improvements        | Adding direct support for focus order and tab index.                                                                                                         | Planned    |
@@ -27,7 +26,7 @@ Bug Fixes and Quality improvements - [Project Board](https://github.com/xamarin/
 
 
 ## vNext2 (Q3 2018 Pre-Release)
-----------
+
 | **Feature**                  | **Description**                                                                                     | **Status** |
 | ---------------------------- | --------------------------------------------------------------------------------------------------- | ---------- |
 | Android Fast Renderers       | Entry and Switch.                                                                                   | Planned    |
