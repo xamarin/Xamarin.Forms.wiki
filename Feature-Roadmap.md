@@ -18,7 +18,8 @@ Bug Fixes and Quality improvements - [Project Board](https://github.com/xamarin/
 | GTK# Backend Preview              | Runs Xamarin.Forms on Linux using GTK# 2.                                                                                                                    | Complete   |
 | macOS Backend Preview             | Improvements.                                                                                                                                                | Complete   |
 | .NET Standard 2.0                 | All code moved to .NET Standard 2.0. [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/1306)                                                      | Complete   |
-| Renderer Registration Improvement | Reduce reflection burden by allowing developer to specify which assemblies to search for renderers at initialization.                                        | Planned    |
+| Renderer Registration Improvement | Reduce reflection burden by allowing developer to specify which assemblies to search for renderers at initialization.
+After spiking this work there was no meaningful improvement.                                        | Cut    |
 | Visual State Manager              | Specify states for a control to customize appearance and behavior. [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/1405)                        | Complete   |
 | WP8/8.1 Removed                   | Removed in this version. To allow .NET Standard 2.0 and to improve performance.                                                                              | Complete   |
 | x:Bind                            | Compiled bindings using the same syntax you get in UWP.                                                                                                      | Planned    |
