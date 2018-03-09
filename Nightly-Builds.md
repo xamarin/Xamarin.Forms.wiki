@@ -1,4 +1,4 @@
-Nightly builds may be accessed following the instructions below. Please test and review the very latest updates in Xamarin.Forms and provide feedback to help us improve.
+Master branch builds are made available nightly on this feed, giving you the very latest bug fixes and improvements. Please give it a whirl and provide your feedback to help us improve.
 
 > **Handle with Care**<br/>
 > Nightly builds differ from our pre-release builds. These raw, bleeding edge builds may be below the normal standard of a pre-release. In order for a nightly build to succeed it must pass a suite of automated tests. It has received no additional testing.
