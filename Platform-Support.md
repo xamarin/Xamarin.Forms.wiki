@@ -4,7 +4,7 @@ Repository Maintainer: Microsoft Xamarin.Forms Team<br/>
 Program Manager: [David Ortinau](mailto:david.ortinau@microsoft.com)<br/>
 Engineering Team Lead: Jason Smith
 
-Xamarin fully supports Xamarin.Forms core features which includes data binding, navigation, layouts, control abstractions, and services.
+Microsoft fully supports Xamarin.Forms core features which includes data binding, navigation, layouts, control abstractions, and services.
 
 | **Platform Backend** | **Status**    | **Supported By**      |
 | -------------------- | ------------- | --------------------- |
@@ -26,7 +26,7 @@ Xamarin fully supports Xamarin.Forms core features which includes data binding, 
 
 ## Supported By
 
-**Community** - supported by the contributor and community at large, of which Xamarin is an active participant.<br/>
+**Community** - supported by the contributor and community at large, of which Microsoft is an active participant.<br/>
 **Third Party** - supported by a third party organization.<br/>
-**Xamarin** - the Xamarin.Forms team fully supports these platforms.
+**Microsoft** - the Xamarin.Forms team fully supports these platforms.
 
