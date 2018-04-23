@@ -8,12 +8,12 @@ Xamarin fully supports Xamarin.Forms core features which includes data binding, 
 
 | **Platform Backend** | **Status**    | **Supported By**      |
 | -------------------- | ------------- | --------------------- |
-| Android              | Stable        | Xamarin               |
+| Android              | Stable        | Microsoft             |
 | GTK#                 | Early Preview | Community             |
-| iOS                  | Stable        | Xamarin               |
-| macOS                | Preview       | Xamarin               |
+| iOS                  | Stable        | Microsoft             |
+| macOS                | Preview       | Microsoft             |
 | Tizen                | Stable        | Third Party - Samsung |
-| UWP                  | Stable        | Xamarin               |
+| UWP                  | Stable        | Microsoft             |
 | WPF                  | Early Preview | Community             |
 
 
