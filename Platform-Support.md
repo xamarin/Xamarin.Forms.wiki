@@ -2,7 +2,6 @@ Successful open source requires the strong participation of several parties. We 
 
 Repository Maintainer: Microsoft Xamarin.Forms Team<br/>
 Program Manager: [David Ortinau](mailto:david.ortinau@microsoft.com)<br/>
-Engineering Team Lead: Jason Smith
 
 Microsoft fully supports Xamarin.Forms core features which includes data binding, navigation, layouts, control abstractions, and services.
 
