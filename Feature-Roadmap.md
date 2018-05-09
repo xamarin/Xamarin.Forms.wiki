@@ -33,15 +33,15 @@ Xamarin.Forms 3.1 is now available in pre-release. [Release Notes](https://devel
 | [F100] Editor Auto Resize with Text Changes | [#2091](https://github.com/xamarin/Xamarin.Forms/pull/2091) | Completed |
 | [F100] Added the Entry.IsTextPredictionEnabled property | [#2038](https://github.com/xamarin/Xamarin.Forms/pull/2038) [#2161](https://github.com/xamarin/Xamarin.Forms/pull/2161)  | Completed |
 | [F100] Add ButtonType for return Entry and done Editor | [#2029](https://github.com/xamarin/Xamarin.Forms/pull/2029) | Completed |
-| [F100] [UWP] Button AccessKey                     | [#2061](https://github.com/xamarin/Xamarin.Forms/issues/2061)                         | Complete   |
+| [F100] [UWP] Button AccessKey                     | [#2061](https://github.com/xamarin/Xamarin.Forms/issues/2061)                         | Completed   |
 | [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
 | [F100] Caret position and Color | [#2539](https://github.com/xamarin/Xamarin.Forms/pull/2539)                                        | In Progress    |
 | [F100] Android Bottom Tab Bar | [#1748](https://github.com/xamarin/Xamarin.Forms/pull/1748) | In Progress |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
 | [F100] Underline and Strikethrough | [#2221](https://github.com/xamarin/Xamarin.Forms/pull/2221) | In Progress |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
-| [F100] Span Gesture Recognizers | [#2173](https://github.com/xamarin/Xamarin.Forms/pull/2173) | In Progress |
-| [F100] Adding line height to Label and Span | [#2132](https://github.com/xamarin/Xamarin.Forms/pull/2132) | In Progress |
+| [F100] Span Gesture Recognizers | [#2173](https://github.com/xamarin/Xamarin.Forms/pull/2173) | Completed |
+| [F100] Adding line height to Label and Span | [#2132](https://github.com/xamarin/Xamarin.Forms/pull/2132) | Completed |
 | [F100] Page TitleView                | [#2586](https://github.com/xamarin/Xamarin.Forms/pull/2586)                                                      | In Progress   |
 
 
@@ -57,7 +57,7 @@ Xamarin.Forms 3.1 is now available in pre-release. [Release Notes](https://devel
 | [F100] MaxLines on Label              | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1706)                        | In Progress   |
 | [F100] Size WebView to Content                   | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1711)                                                                          | In Progress   |
 | [F100] Button Padding                       | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1702), [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/2426)                                                                                                      | In Progress    |
-| [F100] UISlider set value | [Issue](https://github.com/xamarin/Xamarin.Forms/pull/2476) | In Progress |
+| [F100] UISlider set value | [Issue](https://github.com/xamarin/Xamarin.Forms/pull/2476) | Completed |
 | [F100] [iOS, Android] Floating Action Button             | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1714)                             | Planned    |
 | [F100] Button and Label Parity | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1668) | In Progress |
 | [F100] Allow overriding them captitalization on Android | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1676) | In Progress |
