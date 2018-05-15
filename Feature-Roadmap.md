@@ -36,7 +36,7 @@ Xamarin.Forms 3.1 is now available in pre-release. [Release Notes](https://devel
 | [F100] [UWP] Button AccessKey                     | [#2061](https://github.com/xamarin/Xamarin.Forms/issues/2061)                         | Completed   |
 | [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
 | [F100] Caret position and Color | [#2539](https://github.com/xamarin/Xamarin.Forms/pull/2539)                                        | In Progress    |
-| [F100] Android Bottom Tab Bar | [#1748](https://github.com/xamarin/Xamarin.Forms/pull/1748) | In Progress |
+| [F100] Android Bottom Tab Bar | [#1748](https://github.com/xamarin/Xamarin.Forms/pull/1748) | Completed |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
 | [F100] Underline and Strikethrough | [#2221](https://github.com/xamarin/Xamarin.Forms/pull/2221) | In Progress |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
