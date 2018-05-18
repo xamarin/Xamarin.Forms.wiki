@@ -42,13 +42,13 @@ Xamarin.Forms 3.1 is now available in pre-release. [Release Notes](https://devel
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
 | [F100] Span Gesture Recognizers | [#2173](https://github.com/xamarin/Xamarin.Forms/pull/2173) | Completed |
 | [F100] Adding line height to Label and Span | [#2132](https://github.com/xamarin/Xamarin.Forms/pull/2132) | Completed |
-| [F100] Page TitleView                | [#2586](https://github.com/xamarin/Xamarin.Forms/pull/2586)                                                      | In Progress   |
 
 
 ## vNext2 (July/August 2018)
 
 | **Feature**                  | **Description**                                                                                     | **Status** |
 | ---------------------------- | --------------------------------------------------------------------------------------------------- | ---------- |
+| [F100] Page TitleView                | [#2586](https://github.com/xamarin/Xamarin.Forms/pull/2586)                                                      | In Progress   |
 | [F100] Rounded Corners | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Planned |
 | [F100] Rounded Image | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1664) | Planned |
 | [F100] ProgressBar.Height                               | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1694) | In Progress   |
