@@ -10,7 +10,7 @@ Microsoft fully supports Xamarin.Forms core features which includes data binding
 | Android              | Stable        | Microsoft             |
 | GTK#                 | Early Preview - [Report](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Status.md) | Community             |
 | iOS                  | Stable        | Microsoft             |
-| macOS                | Preview - [Report](https://github.com/xamarin/Xamarin.Forms/Wiki/Platform-Support/Platform-Support-macOS-Status.md)       | Microsoft             |
+| macOS                | Preview - [Report](https://github.com/xamarin/Xamarin.Forms/wiki/Platform-Support-macOS-Status)       | Microsoft             |
 | Tizen                | Stable        | Third Party - Samsung |
 | UWP                  | Stable        | Microsoft             |
 | WPF                  | Early Preview - [Report](https://github.com/mohachouch/forms-wpf-progress/blob/master/Status.md) | Community             |
