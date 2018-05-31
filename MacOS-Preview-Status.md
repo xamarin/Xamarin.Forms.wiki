@@ -1,5 +1,3 @@
-# Status
-
 ## To-Do
 * Accessibility
 * List
