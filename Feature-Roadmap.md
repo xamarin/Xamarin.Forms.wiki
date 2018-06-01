@@ -56,7 +56,7 @@ Xamarin.Forms 3.1 is now available in pre-release. [Release Notes](https://devel
 | [F100] InkWell Ripple Effect             | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1689)                                                                                                                  | In Progress   |
 | [F100] MaxLines on Label              | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1706)                        | In Progress   |
 | [F100] Size WebView to Content                   | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1711)                                                                          | In Progress   |
-| [F100] Button Padding                       | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1702), [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/2426)                                                                                                      | In Progress    |
+| [F100] Button Padding                       | [2426](https://github.com/xamarin/Xamarin.Forms/pull/2426)                                                                                                      | Completed    |
 | [F100] UISlider set value | [2476](https://github.com/xamarin/Xamarin.Forms/pull/2476) | Completed |
 | [F100] [iOS, Android] Floating Action Button             | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1714)                             | Planned    |
 | [F100] Button and Label Parity | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1668) | In Progress |
