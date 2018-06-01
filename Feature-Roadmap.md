@@ -34,12 +34,8 @@ Xamarin.Forms 3.1 is now available in pre-release. [Release Notes](https://devel
 | [F100] Added the Entry.IsTextPredictionEnabled property | [#2038](https://github.com/xamarin/Xamarin.Forms/pull/2038) [#2161](https://github.com/xamarin/Xamarin.Forms/pull/2161)  | Completed |
 | [F100] Add ButtonType for return Entry and done Editor | [#2029](https://github.com/xamarin/Xamarin.Forms/pull/2029) | Completed |
 | [F100] [UWP] Button AccessKey                     | [#2061](https://github.com/xamarin/Xamarin.Forms/issues/2061)                         | Completed   |
-| [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
 | [F100] Caret position and Color | [#2539](https://github.com/xamarin/Xamarin.Forms/pull/2539)                                        | Completed    |
 | [F100] Android Bottom Tab Bar | [#1748](https://github.com/xamarin/Xamarin.Forms/pull/1748) | Completed |
-| [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
-| [F100] Underline and Strikethrough | [#2221](https://github.com/xamarin/Xamarin.Forms/pull/2221) | In Progress |
-| [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
 | [F100] Span Gesture Recognizers | [#2173](https://github.com/xamarin/Xamarin.Forms/pull/2173) | Completed |
 | [F100] Adding line height to Label and Span | [#2132](https://github.com/xamarin/Xamarin.Forms/pull/2132) | Completed |
 
@@ -48,6 +44,10 @@ Xamarin.Forms 3.1 is now available in pre-release. [Release Notes](https://devel
 
 | **Feature**                  | **Description**                                                                                     | **Status** |
 | ---------------------------- | --------------------------------------------------------------------------------------------------- | ---------- |
+| [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
+| [F100] Underline and Strikethrough | [#2221](https://github.com/xamarin/Xamarin.Forms/pull/2221) | In Progress |
+| [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
+| [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
 | [F100] Page TitleView                | [#2586](https://github.com/xamarin/Xamarin.Forms/pull/2586)                                                      | In Progress   |
 | [F100] Rounded Corners | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Planned |
 | [F100] Rounded Image | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1664) | Planned |
