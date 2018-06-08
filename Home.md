@@ -14,9 +14,14 @@ Check out the resources linked here and in the sidebar.
 - [Xamarin University](https://university.xamarin.com)
 - [Gitter](https://gitter.im/xamarin/Xamarin.Forms)
 - [Community Slack](https://xamarinchat.herokuapp.com/)
+- [Xamarin Blog](https://blog.xamarin.com/)
 
 ## Issues, Enhancements, Support
-=======
+
 - [Issues](https://github.com/xamarin/Xamarin.Forms/issues)
 - [Enhancements](https://github.com/xamarin/Xamarin.Forms/projects/5)
 - [Visual Studio Support](https://www.visualstudio.com/vs/support/)
+
+## Feedback
+
+We'd love to hear from you about your successes using Xamarin.Forms, as well as where you'd like to see the platform improve! Please send feedback to [David Ortinau](david.ortinau@microsoft.com), Senior Program Manager for Xamarin Mobile SDKs.
