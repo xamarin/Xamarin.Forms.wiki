@@ -70,31 +70,6 @@ When you kick off the build later, these will be options you can set.
 
 Check the <em>Clean</em> box.
 
-### Generate The Documentation
-Build all the appropriate xml files needed by the IDEs to display documentation. To do this you’ll need one Batch Script and three Command Line tasks. You've already mastered finding tasks and adding them to the process, so let’s forgo repeating that. Here are the settings for those tasks.
-
-<strong>Batch Script</strong><br/>
-<strong>Display Name:</strong> Update XML Documentation<br/>
-<strong>Path:</strong> update-docs-windows.bat
-
-<strong>Command Line</strong><br/>
-<strong>Display Name:</strong> Generate XML Documentation (Core)<br/>
-<strong>Tool:</strong> $(Build.SourcesDirectory)\tools\mdoc\mdoc.exe<br/>
-<strong>Arguments:</strong> export-msxdoc -o Xamarin.Forms.Core.xml Xamarin.Forms.Core<br/>
-<strong>Working Folder:</strong> docs
-
-<strong>Command Line</strong><br/>
-<strong>Display Name:</strong> Generate XML Documentation (XAML)<br/>
-<strong>Tool:</strong> $(Build.SourcesDirectory)\tools\mdoc\mdoc.exe<br/>
-<strong>Arguments:</strong> export-msxdoc -o Xamarin.Forms.Xaml.xml Xamarin.Forms.Xaml<br/>
-<strong>Working Folder:</strong> docs
-
-<strong>Command Line</strong><br/>
-<strong>Display Name:</strong> Generate XML Documentation (XAML)<br/>
-<strong>Tool:</strong> $(Build.SourcesDirectory)\tools\mdoc\mdoc.exe<br/>
-<strong>Arguments:</strong> export-msxdoc -o Xamarin.Forms.Maps.xml Xamarin.Forms.Maps<br/>
-<strong>Working Folder:</strong> docs
-
 ### Package The NuGet
 Finally, the step you’ve been waiting so patiently for! Add a “NuGet Packager” task and configure it.
 
