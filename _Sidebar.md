@@ -1,4 +1,5 @@
-- [HOME](https://github.com/xamarin/xamarin.forms/wiki)
+General Info
+========
 - [Feature Roadmap](https://github.com/xamarin/Xamarin.Forms/wiki/Feature-Roadmap)
 - [How to Build Xamarin.Forms NuGet](https://github.com/xamarin/Xamarin.Forms/wiki/How-to-Build-Xamarin.Forms-NuGet)
 - [How to Contribute](https://github.com/xamarin/Xamarin.Forms/wiki/How-to-Contribute)
