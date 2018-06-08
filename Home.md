@@ -24,4 +24,4 @@ Check out the resources linked here and in the sidebar.
 
 ## Feedback
 
-We'd love to hear from you about your successes using Xamarin.Forms, as well as where you'd like to see the platform improve! Please send feedback to [David Ortinau](david.ortinau@microsoft.com), Senior Program Manager for Xamarin Mobile SDKs.
+We'd love to hear from you about your successes using Xamarin.Forms, as well as where you'd like to see the platform improve! Please send feedback to [David Ortinau](mailto:david.ortinau@microsoft.com), Senior Program Manager for Xamarin Mobile SDKs.
