@@ -1,14 +1,14 @@
 Xamarin.Forms is a cross-platform UI toolkit for Android, iOS, and Universal Windows Platform.
 
 ## General Info
-=======
+
 Check out the resources linked here and in the sidebar. 
 
 - [Current Version](https://www.nuget.org/packages/Xamarin.Forms/)
 - [Release Notes](https://developer.xamarin.com/releases/xamarin-forms/)
 
 ## Where to Find Help
-=======
+
 - [Documentation & Guides](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/)
 - [Xamarin Community Forums](https://forums.xamarin.com/)
 - [Xamarin University](https://university.xamarin.com)
