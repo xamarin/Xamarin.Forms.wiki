@@ -9,7 +9,7 @@ Check out the resources linked here and in the sidebar.
 
 ## Where to Find Help
 
-- [Documentation & Guides](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/)
+- [Microsoft Documentation & Guides](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/)
 - [Xamarin Community Forums](https://forums.xamarin.com/)
 - [Xamarin University](https://university.xamarin.com)
 - [Gitter](https://gitter.im/xamarin/Xamarin.Forms)
