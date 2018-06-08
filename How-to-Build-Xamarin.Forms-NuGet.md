@@ -1,3 +1,5 @@
+> Check out this updated blog post, [Debugging Xamarin Open Source Frameworks: Part 1 – Xamarin.Forms](https://blog.xamarin.com/debugging-xamarin-forms/)
+
 There are 2 recommended options for building Xamarin.Forms and packaging a NuGet to be distributed within a local organization. 
 
 1. On Windows
