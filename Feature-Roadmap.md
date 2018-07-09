@@ -30,7 +30,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [F100] UISlider set value | [2476](https://github.com/xamarin/Xamarin.Forms/pull/2476) | Completed |
 | [F100] [iOS, Android] Floating Action Button             | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1714)                             | Planned    |
 | [F100] Button and Label Parity | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1668) | In Progress |
-| [F100] Allow overriding them captitalization on Android | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1676) | In Progress |
+| [F100] Allow overriding theme capitalization setting on Android | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1676) | In Progress |
 | [F100] WKWebView on iOS | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1666) | In Progress |
 | [F100] PinsSource on Forms.Map | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1708) | In Progress |
 | [F100] Android WebView zoom controls | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1661) | In Progress |
