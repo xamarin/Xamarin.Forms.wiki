@@ -15,7 +15,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | **Feature**                  | **Description**                                                                                     | **Status** |
 | ---------------------------- | --------------------------------------------------------------------------------------------------- | ---------- |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
-| [F100] Underline and Strikethrough | [#2221](https://github.com/xamarin/Xamarin.Forms/pull/2221) | In Progress |
+| [F100] Underline and Strikethrough | [#2221](https://github.com/xamarin/Xamarin.Forms/pull/2221) | Completed |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
 | [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
 | [F100] Page TitleView                | [#2586](https://github.com/xamarin/Xamarin.Forms/pull/2586)                                                      | Completed   |
