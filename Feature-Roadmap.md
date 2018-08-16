@@ -32,10 +32,10 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
 | [F100] Button and Label Parity | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1668) | In Progress |
 | [F100] PinsSource on Forms.Map | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1708) | In Progress |
+| [F100] Android WebView zoom controls | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1661) | In Progress |
 | CSS Improvements         | [#3276](https://github.com/xamarin/Xamarin.Forms/pull/3276) [#3466](https://github.com/xamarin/Xamarin.Forms/pull/3466)                        | In Progress    |
 | x:Bind |                                                                                    | In Progress    |
 | Accessibility Improvements - Tab Index        | [#2795](https://github.com/xamarin/Xamarin.Forms/pull/2795)                                                                                                         | In Progress  |
-| [F100] Android WebView zoom controls | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1661) | In Progress |
 | Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  | In Progress    |
 
 
