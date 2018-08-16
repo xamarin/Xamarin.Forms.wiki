@@ -36,8 +36,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | x:Bind |                                                                                    | In Progress    |
 | Accessibility Improvements - Tab Index        | [#2795](https://github.com/xamarin/Xamarin.Forms/pull/2795)                                                                                                         | In Progress  |
 | [F100] Android WebView zoom controls | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1661) | In Progress |
-| Lifecycle Events                     | Make lifecycle events consistent and add missing events.  | Planned    |
-| macOS Improvements         | Continue working towards feature parity.                                                                         | Planned    |
+| Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  | In Progress    |
 
 
 ## Help Wanted
