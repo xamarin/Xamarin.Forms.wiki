@@ -26,7 +26,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
 | [F100] WKWebView on iOS | [#3346](https://github.com/xamarin/Xamarin.Forms/pull/3346) | Completed |
-| [F100] MaxLines on Label              | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1706)                        | Completed   |
+| [F100] MaxLines on Label              | [#3318](https://github.com/xamarin/Xamarin.Forms/pull/3318)                        | Completed   |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
 | [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
