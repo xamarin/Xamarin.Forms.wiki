@@ -10,7 +10,9 @@ Bug Fixes and Quality improvements - [Project Board](https://github.com/xamarin/
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
-## vNext (July/August 2018)
+## vNext (August/September 2018)
+
+3.2.0 available in pre-release now.
 
 | **Feature**                  | **Description**                                                                                     | **Status** |
 | ---------------------------- | --------------------------------------------------------------------------------------------------- | ---------- |
@@ -21,19 +23,17 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | Visual State Manager Improvements Spec            |                                           | Completed    |
 | Gesture Recognizers Spec             | [Specs](https://github.com/xamarin/Xamarin.Forms/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+gesture+label%3A%22t%2Fenhancement+%E2%9E%95%22+label%3A%22a%2Fgestures%22)                                                         | Completed    |
 
-## vNext2 (August/September 2018)
+## vNext2 (October/November 2018)
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
 | [F100] WKWebView on iOS | [#3346](https://github.com/xamarin/Xamarin.Forms/pull/3346) | Completed |
 | [F100] MaxLines on Label              | [#3318](https://github.com/xamarin/Xamarin.Forms/pull/3318)                        | Completed   |
+| CSS Improvements         | [#3276](https://github.com/xamarin/Xamarin.Forms/pull/3276) [#3466](https://github.com/xamarin/Xamarin.Forms/pull/3466)                        | Completed    |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
 | [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
-| [F100] Button and Label Parity | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1668) | In Progress |
-| [F100] PinsSource on Forms.Map | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1708) | In Progress |
-| [F100] Android WebView zoom controls | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1661) | In Progress |
-| CSS Improvements         | [#3276](https://github.com/xamarin/Xamarin.Forms/pull/3276) [#3466](https://github.com/xamarin/Xamarin.Forms/pull/3466)                        | In Progress    |
+| [F100] Android WebView zoom controls | [#3607](https://github.com/xamarin/Xamarin.Forms/pull/3607) | In Progress |
 | x:Bind |                                                                                    | In Progress    |
 | Accessibility Improvements - Tab Index        | [#2795](https://github.com/xamarin/Xamarin.Forms/pull/2795)                                                                                                         | In Progress  |
 | Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  | In Progress    |
@@ -50,6 +50,9 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [F100] Size WebView to Content                   | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1711)                                                                          | Ready for Implementation   |
 | [F100] [iOS, Android] Floating Action Button             | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1714)                             | Ready for Implementation    |
 | [F100] Allow overriding theme capitalization setting on Android | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1676) | Ready for Implementation |
+| [F100] Button and Label Parity | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1668) | In Progress |
+| [F100] PinsSource on Forms.Map | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1708) | In Progress |
+
 
 
 ## Status Legend
