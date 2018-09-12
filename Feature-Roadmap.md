@@ -34,9 +34,16 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
 | [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
 | [F100] Android WebView zoom controls | [#3607](https://github.com/xamarin/Xamarin.Forms/pull/3607) | In Progress |
-| x:Bind |                                                                                    | In Progress    |
 | Accessibility Improvements - Tab Index        | [#2795](https://github.com/xamarin/Xamarin.Forms/pull/2795)                                                                                                         | In Progress  |
 | Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  | In Progress    |
+
+## Future
+
+| **Feature**                       | **Description**                                                                                                                                              | **Status** |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
+| Shell, MaterialShell | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2415) - see shell branch | In Progress |
+| CollectionView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) | In Progress |
+| x:Bind | [Project](https://github.com/xamarin/Xamarin.Forms/projects/7)                                                                                   | In Progress    |
 
 
 ## Help Wanted
