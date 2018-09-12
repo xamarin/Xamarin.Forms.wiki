@@ -41,8 +41,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
-| Shell, MaterialShell | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2415) - see shell branch | In Progress |
-| CollectionView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) | In Progress |
+| Shell, MaterialShell | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2415) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/shell) | In Progress |
+| CollectionView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/lv2spike) | In Progress |
 | x:Bind | [Project](https://github.com/xamarin/Xamarin.Forms/projects/7)                                                                                   | In Progress    |
 
 
