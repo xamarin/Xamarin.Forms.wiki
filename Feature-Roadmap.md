@@ -4,15 +4,14 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 3.1.0 is the current stable release.
-Bug Fixes and Quality improvements - [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/4)
+Xamarin.Forms 3.2.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/11)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
 ## vNext (August/September 2018)
 
-3.2.0 available in pre-release now.
+3.3.0 available in pre-release now. [Release Notes](https://developer.xamarin.com/releases/xamarin-forms/xamarin-forms-3.3/)
 
 | **Feature**                  | **Description**                                                                                     | **Status** |
 | ---------------------------- | --------------------------------------------------------------------------------------------------- | ---------- |
