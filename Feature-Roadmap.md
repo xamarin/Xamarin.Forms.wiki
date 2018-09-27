@@ -9,20 +9,9 @@ Xamarin.Forms 3.2.0 is the current stable release. [Project Board](https://githu
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
-## vNext (August/September 2018)
+## vNext (October/November 2018)
 
 3.3.0 available in pre-release now. [Release Notes](https://developer.xamarin.com/releases/xamarin-forms/xamarin-forms-3.3/)
-
-| **Feature**                  | **Description**                                                                                     | **Status** |
-| ---------------------------- | --------------------------------------------------------------------------------------------------- | ---------- |
-| [F100] Underline and Strikethrough | [#2221](https://github.com/xamarin/Xamarin.Forms/pull/2221) | Completed |
-| [F100] Page TitleView                | [#2586](https://github.com/xamarin/Xamarin.Forms/pull/2586)                                                      | Completed   |
-| [F100] Button Padding                       | [2426](https://github.com/xamarin/Xamarin.Forms/pull/2426)                                                                                                      | Completed    |
-| [F100] UISlider set value | [2476](https://github.com/xamarin/Xamarin.Forms/pull/2476) | Completed |
-| Visual State Manager Improvements Spec            |                                           | Completed    |
-| Gesture Recognizers Spec             | [Specs](https://github.com/xamarin/Xamarin.Forms/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+gesture+label%3A%22t%2Fenhancement+%E2%9E%95%22+label%3A%22a%2Fgestures%22)                                                         | Completed    |
-
-## vNext2 (October/November 2018)
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
