@@ -17,9 +17,9 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
 | Accessibility Improvements - Tab Index        | [#2795](https://github.com/xamarin/Xamarin.Forms/pull/2795)                                                                                                         | Completed  |
 | Make AutomationID Bindable | [#3879](https://github.com/xamarin/Xamarin.Forms/pull/3879) | Completed |
+| [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | Completed   |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
-| [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | In Progress   |
 | [F100] Android WebView zoom controls | [#3607](https://github.com/xamarin/Xamarin.Forms/pull/3607) | In Progress |
 | Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  | In Progress    |
 
