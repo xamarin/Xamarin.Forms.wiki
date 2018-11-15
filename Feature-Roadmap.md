@@ -4,20 +4,17 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 3.3.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/15)
+Xamarin.Forms 3.4.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/22)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
-## vNext (October/November 2018)
+## vNext (November/December 2018)
 
-3.4.0 available in pre-release now. [Release Notes](https://developer.xamarin.com/releases/xamarin-forms/xamarin-forms-3.4/)
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
-| Accessibility Improvements - Tab Index        | [#2795](https://github.com/xamarin/Xamarin.Forms/pull/2795)                                                                                                         | Completed  |
-| Make AutomationID Bindable | [#3879](https://github.com/xamarin/Xamarin.Forms/pull/3879) | Completed |
-| [F100] ImageButton             | [#1974](https://github.com/xamarin/Xamarin.Forms/pull/1974)                                                                                                                                                | Completed   |
+| Accessibility Improvements - Tab Index iOS and Android       |                                                                                                     | In Progress  |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
 | [F100] Android WebView zoom controls | [#3607](https://github.com/xamarin/Xamarin.Forms/pull/3607) | In Progress |
