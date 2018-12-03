@@ -36,7 +36,6 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [F100] Rounded Corners | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Ready for Implementation |
 | [F100] Rounded Image | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1664) | Ready for Implementation |
 | [F100] ProgressBar.Height                               | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1694) | Ready for Implementation   |
-| [F100] InkWell Ripple Effect             | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1689)                                                                                                                  | Ready for Implementation   |
 | [F100] Size WebView to Content                   | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1711)                                                                          | Ready for Implementation   |
 | [F100] [iOS, Android] Floating Action Button             | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1714)                             | Ready for Implementation    |
 | [F100] Allow overriding theme capitalization setting on Android | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1676) | Ready for Implementation |
