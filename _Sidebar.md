@@ -2,7 +2,7 @@ General Info
 ========
 - [Feature Roadmap](https://github.com/xamarin/Xamarin.Forms/wiki/Feature-Roadmap)
 - [How to Build Xamarin.Forms NuGet](https://github.com/xamarin/Xamarin.Forms/wiki/How-to-Build-Xamarin.Forms-NuGet)
-- [How to Contribute](https://github.com/xamarin/Xamarin.Forms/wiki/How-to-Contribute)
+- [How to Contribute](https://github.com/xamarin/Xamarin.Forms/blob/master/.github/CONTRIBUTING.md)
 - [Nightly Builds](https://github.com/xamarin/Xamarin.Forms/wiki/Nightly-Builds)
 - [Submitting Issues](https://github.com/xamarin/Xamarin.Forms/wiki/Submitting-Issues)
 
