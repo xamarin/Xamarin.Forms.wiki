@@ -4,44 +4,33 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 3.4.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/22)
+Xamarin.Forms 3.5.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/22)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
-## vNext (November/December 2018)
+## vNext (February/March 2018)
 
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
 | Accessibility Improvements - Tab Index iOS and Android       |                                                                                                     | In Progress  |
-| [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | In Progress |
-| [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | In Progress |
+| [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | Completed |
+| [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | Cut |
 | [F100] Android WebView zoom controls | [#3607](https://github.com/xamarin/Xamarin.Forms/pull/3607) | In Progress |
-| Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  | In Progress    |
+| Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  |Cut    |
+| PinSource for Map | [#4269](https://github.com/xamarin/Xamarin.Forms/pull/4269) | Completed |
+| Slider drag events/commands | [#4423](https://github.com/xamarin/Xamarin.Forms/pull/4423) | Completed |
+ 
 
 ## Future
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
-| Shell, MaterialShell | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2415) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/shell) | In Progress |
+| Shell | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2415) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/shell) | In Progress |
 | CollectionView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/lv2spike) | In Progress |
 | Visual | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4435) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/visual) | In Progress |
-
-
-## Help Wanted
-
-| **Feature**                       | **Description**                                                                                                                                              | **Status** |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
-| [F100] Rounded Corners | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Ready for Implementation |
-| [F100] Rounded Image | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1664) | Ready for Implementation |
-| [F100] ProgressBar.Height                               | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1694) | Ready for Implementation   |
-| [F100] Size WebView to Content                   | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1711)                                                                          | Ready for Implementation   |
-| [F100] [iOS, Android] Floating Action Button             | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1714)                             | Ready for Implementation    |
-| [F100] Allow overriding theme capitalization setting on Android | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1676) | Ready for Implementation |
-| [F100] Button and Label Parity | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1668) | In Progress |
-| [F100] PinsSource on Forms.Map | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/1708) | In Progress |
-
+| CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Branch](https://github.com/xamarin/Xamarin.Forms/tree/spec-carousel) | In Progress |
 
 
 ## Status Legend
@@ -51,6 +40,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | **In Progress** | Development work has begun.                                                                           |
 | **In Review**   | Primary development work has been completed and is currently being reviewed, but has not been merged. |
 | **Completed**   | The work has finished, approved in review, merged and available on our Nightly feed.                  |
+| **Cut** | This work has been removed from the release plan. It may be considered for a future release. | 
 
 ## Have a proposal? 
 Check out [our guide on submitting proposals](https://github.com/xamarin/Xamarin.Forms/blob/master/CONTRIBUTING.md).
