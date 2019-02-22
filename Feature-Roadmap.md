@@ -9,7 +9,7 @@ Xamarin.Forms 3.5.0 is the current stable release. [Project Board](https://githu
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
-## vNext (February/March 2019)
+## 3.6.0 (March 2019)
 
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
@@ -17,19 +17,26 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | Accessibility Improvements - Tab Index iOS and Android       |                                                                                                     | In Progress  |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | Completed |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | Cut |
-| [F100] Android WebView zoom controls | [#3607](https://github.com/xamarin/Xamarin.Forms/pull/3607) | Completed |
 | Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  |Cut    |
 | PinSource for Map | [#4269](https://github.com/xamarin/Xamarin.Forms/pull/4269) | Completed |
 | Slider drag events/commands | [#4423](https://github.com/xamarin/Xamarin.Forms/pull/4423) | Completed |
+| Visual | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4435) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/visual) | Completed |
+ 
+## 4.0.0 (April/May 2019)
+
+
+| **Feature**                       | **Description**                                                                                                                                              | **Status** |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
+| Accessibility Improvements - Tab Index iOS and Android       |                                                                                                     | In Progress  |
+| Shell | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2415) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/shell) | In Progress |
+| CollectionView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/lv2spike) | In Progress |
+| [F100] Android WebView zoom controls | [#3607](https://github.com/xamarin/Xamarin.Forms/pull/3607) | Completed |
  
 
 ## Future
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
-| Shell | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2415) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/shell) | In Progress |
-| CollectionView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/lv2spike) | In Progress |
-| Visual | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4435) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/visual) | In Progress |
 | CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Branch](https://github.com/xamarin/Xamarin.Forms/tree/spec-carousel) | In Progress |
 
 
