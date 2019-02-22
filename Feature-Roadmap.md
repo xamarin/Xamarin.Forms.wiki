@@ -14,7 +14,6 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 
 | **Feature**                       | **Description**                                                                                                                                              | **Status** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
-| Accessibility Improvements - Tab Index iOS and Android       |                                                                                                     | In Progress  |
 | [F100] Read-Only Entry Property | [#1972](https://github.com/xamarin/Xamarin.Forms/pull/1972) | Completed |
 | [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202) | Cut |
 | Lifecycle Events                     | [#3214](https://github.com/xamarin/Xamarin.Forms/pull/3214)  |Cut    |
