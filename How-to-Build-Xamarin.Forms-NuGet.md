@@ -6,6 +6,19 @@ There are 2 recommended options for building Xamarin.Forms and packaging a NuGet
 2. On Visual Studio Team Services (VSTS)
 
 ## On Windows
+
+The following PowerShell script will create a NuGet inside the .\artifacts\ directory. The name of the NuGet will be based on the current active branch/tag.
+```ps1
+./build.ps1 -Target NugetPack
+```
+
+If you would like to use your own name then you can use the following
+```ps1
+./build.ps1 -Target NugetPack -ScriptArgs '-packageVersion="9.9.9-custom"'
+```
+
+### If there is no ./build.ps1 file then you are on a branch prior to the addition of the Cake scripts and you can use the following instructions
+
 To build Xamarin.Forms Nuget locally is most easily done on a Windows machine. You'll want to use Visual Studio 2015 if you are including the soon to be deprecated Windows Phone 8 and 8.1, or you can use Visual Studio 2017. 
 
 The build is quite straight forward: 
