@@ -33,8 +33,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [F100] LetterSpacing              | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/5167)                                                                | In Progress |
 | [F100] VisualStateManager Target  | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/5034)                                                                | In Progress |
 | [F100] Label HTML string          | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4527)                                                                | In Progress |
-| [F100] Improved Lifecycle Events  |                                                                                                                                   | In Progress |
-| [F100] Floating Action Button     |                                                                                                                                   | In Progress |
+| [F100] Improved Lifecycle Events  |                                                                                                                                   | Proposed |
+| [F100] Floating Action Button     |                                                                                                                                   | Proposed |
 
 
 
