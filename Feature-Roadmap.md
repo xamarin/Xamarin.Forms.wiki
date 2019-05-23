@@ -14,15 +14,13 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | Material Styling                  | Spec Needed                                                                                                                       | Proposed    |
 | [F100] Checkbox                   | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1728) | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4369) | In Progress |
-| Shell Flyout Footer               | Spec Needed                                                                                                                       | Proposed    |
-| Shell Flyout ContentTemplate      | Spec Needed                                                                                                                       | Proposed    |
 | [F100] MediaElement / MediaPlayer | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1692) | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | In Progress |
 | [F100] CameraView                 | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730) | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4084) | In Progress |
 | [F100] RadioButton                | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/5349)                                                                | In Progress |
 | [F100] LetterSpacing              | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/5167)                                                                | In Progress |
 | [F100] VisualStateManager Target  | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/5034)                                                                | In Progress |
 | [F100] Label HTML string          | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4527)                                                                | In Progress |
-| [F100] Improved Lifecycle Events  |                                                                                                                                   | Proposed |
+| [F100] Improved Lifecycle Events  | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3214) [Branch](https://github.com/xamarin/Xamarin.Forms/tree/fix_gh2210)                                                                                                                                  | In Progress |
 | [F100] Floating Action Button     |                                                                                                                                   | Proposed |
 
 
@@ -32,6 +30,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/lv2spike)           | In Progress |
 | CarouselView                      | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Branch](https://github.com/xamarin/Xamarin.Forms/tree/spec-carousel)        | Proposed    |
+| Shell Flyout Footer               | Spec Needed                                                                                                                       | Proposed    |
+| Shell Flyout ContentTemplate      | Spec Needed                                                                                                                       | Proposed    |
 | Shell Transitions                 | Spec Needed [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4770)  - [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed    |
 | Shell Segues                      | Spec Needed (Spike from Corrado) [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4594)                                            | Proposed    |
 | Shell TitleView                   | Template level control of the entire experience Spec Needed? Issue has been raised since forever.                                         | Proposed    |
