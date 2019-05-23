@@ -4,21 +4,10 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 3.6.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/6)
+Xamarin.Forms 4.0.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/29)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
-
-## **4.0.0 (April/May 2019)**
-| **Feature**                                          | **Description**                                                                                                              | **Status** |
-| ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| Accessibility Improvements - Tab Index iOS & Android | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3989)                                                           | Completed  |
-| Shell                                                | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2415) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/shell) | Completed  |
-| [F100] Android WebView zoom controls                 | [#3607](https://github.com/xamarin/Xamarin.Forms/pull/3607)                                                                  | Completed  |
-| ImageSource Unification                              | [#4915](https://github.com/xamarin/Xamarin.Forms/pull/4915)                                                                  | Completed  |
-| Android Fast Renderers on by default                 | [#5926](https://github.com/xamarin/Xamarin.Forms/pull/5926)                                                                  | Completed  |
-
-
 
 ## 4.1.0 (May/June 2019)
 | **Feature**                       | **Description**                                                                                                                   | **Status**  |
