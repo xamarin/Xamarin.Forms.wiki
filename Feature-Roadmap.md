@@ -30,8 +30,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/lv2spike)           | In Progress |
 | CarouselView                      | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Branch](https://github.com/xamarin/Xamarin.Forms/tree/spec-carousel)        | Proposed    |
-| Shell Flyout Footer               | Spec Needed                                                                                                                       | Proposed    |
-| Shell Flyout ContentTemplate      | Spec Needed                                                                                                                       | Proposed    |
+| Shell Flyout Footer               | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6292) | Proposed    |
+| Shell Flyout ContentTemplate      | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293)                                                                                                                       | Proposed    |
 | Shell Transitions                 | Spec Needed [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4770)  - [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed    |
 | Shell Segues                      | Spec Needed (Spike from Corrado) [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4594)                                            | Proposed    |
 | Shell TitleView                   | Template level control of the entire experience Spec Needed? Issue has been raised since forever.                                         | Proposed    |
