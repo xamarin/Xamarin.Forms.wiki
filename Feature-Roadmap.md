@@ -12,7 +12,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 ## 4.1.0 (May/June 2019)
 | **Feature**                       | **Description**                                                                                                                   | **Status**  |
 | --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| Material Styling                  | Spec Needed                                                                                                                       | Proposed    |
+| Material Styling                  | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005)                                                                                                                       | Proposed    |
 | [F100] Checkbox                   | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1728) | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4369) | In Progress |
 | [F100] MediaElement / MediaPlayer | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1692) | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | In Progress |
 | [F100] CameraView                 | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730) | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4084) | In Progress |
@@ -32,9 +32,9 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | CarouselView                      | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Branch](https://github.com/xamarin/Xamarin.Forms/tree/spec-carousel)        | Proposed    |
 | Shell Flyout Footer               | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6292) | Proposed    |
 | Shell Flyout ContentTemplate      | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293)                                                                                                                       | Proposed    |
-| Shell Transitions                 | Spec Needed [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4770)  - [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed    |
-| Shell Segues                      | Spec Needed (Spike from Corrado) [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4594)                                            | Proposed    |
-| Shell TitleView                   | Template level control of the entire experience Spec Needed? Issue has been raised since forever.                                         | Proposed    |
+| Shell Transitions                 | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4770)  - [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed    |
+| Shell Segues                      | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4594)                                            | Proposed    |
+| Shell TitleView                   | Template level control of the entire experience.                                         | Proposed    |
 | Shell Top Tab Template            | Spec Needed                                                                                                                               | Proposed    |
 | Shell Bottom Tab Template         | Need full control of styling individual tabs (center raised for example) Spec Needed                                                      | Proposed    |
 | GlideX                            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3577)                                                                              | Proposed    |
