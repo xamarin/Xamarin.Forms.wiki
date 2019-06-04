@@ -9,6 +9,7 @@ Xamarin.Forms 4.0.0 is the current stable release. [Project Board](https://githu
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
+
 ## **4.1.0 (June/July 2019)**
 | **Feature**                       | **Description**                                                                                                                   | **Status**  |
 | --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -20,17 +21,17 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 ## **4.2.0 (August/September 2019)**
 | **Feature**                       | **Description**                                                                                                                           | **Status**  |
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172) - [Branch](https://github.com/xamarin/Xamarin.Forms/tree/lv2spike)           | In Progress |
-| CarouselView                      | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Branch](https://github.com/xamarin/Xamarin.Forms/tree/spec-carousel)        | Proposed    |
-| Material Styling                  | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005)                                                                                                                       | Proposed    |
-| [F100] MediaElement / MediaPlayer | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1692)  [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | In Progress |
-| [F100] CameraView                 | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730)  [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4084) | In Progress |
-| [F100] RadioButton                | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/5349)                                                                | In Progress |
-| [F100] LetterSpacing              | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/5167)                                                                | In Progress |
-| [F100] VisualStateManager Target  | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/5034)                                                                | In Progress |
-| [F100] Label HTML string          | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4527)                                                                | In Progress |
+| CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)           | In Progress |
+| [Spec] CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5044) | In Progress |
+| [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
+| [F100] MediaElement/MediaPlayer | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1692) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3482) | In Progress |
+| [F100] CameraView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4084) | In Progress |
+| [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5349) | In Progress |
+| [F100] Letter spacing | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4855) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5167) | In Progress |
+| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034) | In Progress |
+| [F100] Make Label display HTML from a string | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4504) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4527) | In Progress |
 | [F100] Improved Lifecycle Events  | ~~[Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3214)~~ [Branch](https://github.com/xamarin/Xamarin.Forms/tree/fix_gh2210)                                                                                                                                  | In Progress |
-| [F100] Floating Action Button     | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3295)                                                                                                                                  | In Progress |
+| [F100] Floating Action Buttons | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1714) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3295) | In Progress |
 | Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| In Progress |
 
 
@@ -40,17 +41,18 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | ---------------------------- | ------------------------------------------------------------ | ---------- |
 | [F100] Rounded Corners       | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Proposed   |
 | [F100] Bordered Views        | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1695) | Proposed   |
-| [F100] GIF Animation Support | [#2202](https://github.com/xamarin/Xamarin.Forms/pull/2202)  | Proposed   |
-| Gradients/Brushes            |                                                              | Proposed   |
-| Shell Flyout Footer               | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6292) | Proposed    |
-| Shell Flyout ContentTemplate      | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293)                                                                                                                       | Proposed    |
-| Shell Transitions                 | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4770)  - [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed    |
-| Shell Segues                      | [Issue](https://github.com/xamarin/Xamarin.Forms/issues/4594)                                            | Proposed    |
+| [F100] GIF Animation Support | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/2202)  | In Progress   |
+| Gradients/Brushes            |     Spec needed                                                         | Proposed   |
+| [Spec] Shell Flyout Content Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293) | Proposed |
+| [Spec]  Shell Flyout Footer Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6292) | Proposed |
+| [Shell] Specify transitions | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4770) | Proposed |
+| [Spec]  Transitions Api | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed |
+| [Shell] Segue navigation | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4594) | Proposed |
 | Shell TitleView                   | Template level control of the entire experience.                                         | Proposed    |
 | Shell Top Tab Template            | Spec Needed                                                                                                                               | Proposed    |
 | Shell Bottom Tab Template         | Need full control of styling individual tabs (center raised for example) Spec Needed                                                      | Proposed    |
-| GlideX                            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3577)                                                                              | Proposed    |
-| [F100] RelativeSource Binding     | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3847)  [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4375)         | In Progress |
+| [Enhancement] Convert all default image handling in Android over to using Glide | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3577) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/2202) | In Progress |
+| [F100] Add support for RelativeSource binding | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3847) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4375) | In Progress |
 | [F100] Transparent Navigation Bar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1698)                                                                              | Proposed    |
 
 
@@ -59,7 +61,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| [F100] Android Capitalization Override | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1676) | Proposed   |
+| [F100] Allow overriding theme capitalization settings in Android | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1676) | Proposed |
 
 
 ## Status Legend
