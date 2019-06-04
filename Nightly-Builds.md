@@ -6,13 +6,13 @@ Master branch builds are made available nightly on this feed, giving you the ver
 Nightly builds enable a closer feedback loop with you, our community, as we strive for quality. It also allows you to test and review changes and features that will appear in the next pre-release.
 
 > **Have Feedback?**<br/>
-> Please let us know of any issues you encounter during your testing by completing a [report here](https://bugzilla.xamarin.com/newbug?product=Forms&target_milestone=---).
+> Please let us know of any issues you encounter during your testing by completing a [report here](https://github.com/xamarin/Xamarin.Forms/issues/new/choose).
 
 ## How to Access Nightly Builds
 To access the nightly builds, configure a new source in your IDE's NuGet package manager, choose that source when browsing packages, and be sure to check the pre-release option. The nightly source details are:
 
 > **Xamarin.Forms Nightly**<br/>
-> https://www.myget.org/F/xamarinforms-ci/api/v2
+> https://nugetized.blob.core.windows.net/xamforms-nightly/index.json
 
 ### Visual Studio
 1. Open the settings panel by going to Tools > NuGet Package Manager > Package Manager Settings
