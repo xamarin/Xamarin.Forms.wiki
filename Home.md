@@ -11,7 +11,7 @@ Check out the resources linked here and in the sidebar.
 
 - [Microsoft Documentation & Guides](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/)
 - [Xamarin Community Forums](https://forums.xamarin.com/)
-- [Xamarin University](https://university.xamarin.com)
+- [Microsoft Learn](https://docs.microsoft.com/en-us/learn/browse/?resource_type=module&products=xamarin)
 - [Gitter](https://gitter.im/xamarin/Xamarin.Forms)
 - [Community Slack](https://xamarinchat.herokuapp.com/)
 - [Xamarin Blog](https://blog.xamarin.com/)
