@@ -1,15 +1,14 @@
-Get information about Xamarin Forms version, package version, build and associated commit
+Get information about Xamarin.Forms version, package version, build and associated commit:
 
-Since version Xamarin.Forms 4.0 all assemblies inside the public nupkg provide information of the package version they reference, what commit on github they correspond and what was the build id on AzureDevOps that built the package.
+As of Xamarin.Forms 4.0, all assemblies inside the public nupkg provide information about the package version they reference, the corresponding GitHub commit, and the AzureDevOps build ID that created the package.
 
-This is done by the `Version.targets` and using `GitInfo` to get git commit information and `MSBuilder.GenerateAssemblyInfo` to add this metadata to non sdk style projects.
+We use `Version.targets` and `GitInfo` to get the git commit information, and we use `MSBuilder.GenerateAssemblyInfo` to add this metadata to non-SDK style projects.
 
-You can get this information by consulting the `AssemblyFileVersion` or for more detail info in the `AssemblyInformationalVersion` metadata.
+You can retrieve this information from the `AssemblyFileVersion` or, for more detailed info, the `AssemblyInformationalVersion` metadata.
 
+`AssemblyInformationalVersion` provides something like `{XamarinFormsVersionWithSuffix}+sha.{commit}-azdo.{buildid}`.
 
-`AssemblyInformationalVersion` provides something like `{XamarinFormsVersionWithSuffix}+sha.{commit}-azdo.{buildid}`
-
-Some example code to extract the values
+Some example code to extract the values:
 
 ```
    var xamarinFormsAssembly = Assembly.Load($"Xamarin.Forms.Core");
