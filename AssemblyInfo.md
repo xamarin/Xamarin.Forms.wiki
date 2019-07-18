@@ -18,24 +18,24 @@ Some example code to extract the values
 
     var info = informationalVersion.InformationalVersion.Split('+');
 
-            if (info.Length > 1)
+    if (info.Length > 1)
+    {
+         PackageVersion = info[0];
+         var infos = info[1].Split('-');
+         foreach (var item in infos)
+         {
+            if (item.Contains("azdo."))
             {
-                PackageVersion = info[0];
-                var infos = info[1].Split('-');
-                foreach (var item in infos)
-                {
-                    if (item.Contains("azdo."))
-                    {
-                        BuildId = item.Replace("azdo.", "");
-                        AzdoUrl = $"https://dev.azure.com/devdiv/DevDiv/_build/results?buildId={BuildId}";
-                    }
-                    if (item.Contains("sha."))
-                    {
-                        Sha = item.Replace("sha.", "");
-                        ShaUrl = $"https://github.com/xamarin/Xamarin.Forms/commits/{Sha}";
-                    }
-                }
+               BuildId = item.Replace("azdo.", "");
+               AzdoUrl = $"https://dev.azure.com/devdiv/DevDiv/_build/results?buildId={BuildId}";
             }
+            if (item.Contains("sha."))
+            {
+               Sha = item.Replace("sha.", "");
+               ShaUrl = $"https://github.com/xamarin/Xamarin.Forms/commits/{Sha}";
+            }
+          }
+    }
 ```
  
 
@@ -45,6 +45,6 @@ Some example code to extract the values
 
 Run the sample and visit the AboutPage
 
-![alt text](https://i.ibb.co/ZxZStVB/unnamed-2.jpg "4.2")
+![alt text](https://i.ibb.co/ZxZStVB/unnamed-2.jpg "4.3")
 ![alt text](https://i.ibb.co/928TYYg/unnamed-4.jpg "4.2")
-![alt text](https://i.ibb.co/YN6xYRF/unnamed-3.jpg "4.2")
+![alt text](https://i.ibb.co/YN6xYRF/unnamed-3.jpg "4.1")
