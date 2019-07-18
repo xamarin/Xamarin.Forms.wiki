@@ -5,7 +5,7 @@ General Info
 - [How to Contribute](https://github.com/xamarin/Xamarin.Forms/blob/master/.github/CONTRIBUTING.md)
 - [Nightly Builds](https://github.com/xamarin/Xamarin.Forms/wiki/Nightly-Builds)
 - [Submitting Issues](https://github.com/xamarin/Xamarin.Forms/wiki/Submitting-Issues)
-- [Assembly Info] (https://github.com/xamarin/Xamarin.Forms/wiki/AssemblyInfo)
+- [Assembly Info](https://github.com/xamarin/Xamarin.Forms/wiki/AssemblyInfo)
 
 Platform Support
 ========
