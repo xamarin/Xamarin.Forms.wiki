@@ -1,1 +1,1 @@
-This guide is moved to [here](https://github.com/xamarin/Xamarin.Forms/blob/master/CONTRIBUTING.md).
+This guide is moved to [here](https://github.com/xamarin/Xamarin.Forms/blob/master/.github/CONTRIBUTING.md).
