@@ -32,5 +32,4 @@ If you're ready to submit a new issue, taking the following steps helps expedite
 
 ## Contributing
 
-Think you may have a bug fix, or you'd like to work on fixing one yourself? We greatly welcome PRs with fixes from the community! Check out the [How to Contribute](https://github.com/xamarin/Xamarin.Forms/wiki/How-to-Contribute) page for more info.
-
+Think you may have a bug fix, or you'd like to work on fixing one yourself? We greatly welcome PRs with fixes from the community! Check out the [How to Contribute](https://github.com/xamarin/Xamarin.Forms/blob/master/.github/CONTRIBUTING.md) page for more info.
