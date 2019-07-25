@@ -23,26 +23,24 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | CollectionView (Preview)                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)           | In Progress |
 | CarouselView (Preview) | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5044) | In Progress |
-| [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
-| [F100] MediaElement/MediaPlayer | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1692) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3482) | In Progress |
-| [F100] CameraView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4084) | In Progress |
-| [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5349) | In Progress |
-| [F100] Letter spacing | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4855) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5167) | In Progress |
-| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034) | In Progress |
+| [F100] Letter spacing | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4855) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5167) | Completed |
 | [F100] Make Label display HTML from a string | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4504) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4527) | In Progress |
-| [F100] Improved Lifecycle Events  | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2210) ~~[Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3214)~~ [Branch](https://github.com/xamarin/Xamarin.Forms/tree/fix_gh2210)                                                                                                                                  | In Progress |
-| [F100] Floating Action Buttons | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1714) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3295) | In Progress |
-| Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| In Progress |
-
-
 
 ## **4.3.0 (September/October 2019)**
+
 | **Feature**                  | **Description**                                              | **Status** |
 | ---------------------------- | ------------------------------------------------------------ | ---------- |
 | CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)           | In Progress |
 | [Spec] CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5044) | In Progress |
+| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034) | In Progress |
+| [F100] Improved Lifecycle Events  | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2210) ~~[Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3214)~~ [Branch](https://github.com/xamarin/Xamarin.Forms/tree/fix_gh2210)                                                                                                                                  | In Progress |
+| Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| In Progress |
 | [F100] Rounded Corners       | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Proposed   |
 | [F100] Bordered Views        | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1695) | Proposed   |
+| [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
+| [F100] MediaElement/MediaPlayer | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1692) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3482) | In Progress |
+| [F100] CameraView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4084) | In Progress |
+| [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5349) | In Progress |
 | [F100] GIF Animation Support | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/2202)  | In Progress   |
 | Gradients/Brushes            |     Spec needed                                                         | Proposed   |
 | [Spec] Shell Flyout Content Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293) | Proposed |
@@ -64,6 +62,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | [F100] Allow overriding theme capitalization settings in Android | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1676) | Proposed |
+| [F100] Floating Action Buttons | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1714) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3295) | In Progress |
+
 
 
 ## Status Legend
