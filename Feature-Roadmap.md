@@ -21,8 +21,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 ## **4.2.0 (August/September 2019)**
 | **Feature**                       | **Description**                                                                                                                           | **Status**  |
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)           | In Progress |
-| [Spec] CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5044) | In Progress |
+| CollectionView (Preview)                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)           | In Progress |
+| CarouselView (Preview) | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5044) | In Progress |
 | [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
 | [F100] MediaElement/MediaPlayer | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1692) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3482) | In Progress |
 | [F100] CameraView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4084) | In Progress |
@@ -39,6 +39,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 ## **4.3.0 (September/October 2019)**
 | **Feature**                  | **Description**                                              | **Status** |
 | ---------------------------- | ------------------------------------------------------------ | ---------- |
+| CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)           | In Progress |
+| [Spec] CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5044) | In Progress |
 | [F100] Rounded Corners       | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Proposed   |
 | [F100] Bordered Views        | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1695) | Proposed   |
 | [F100] GIF Animation Support | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/2202)  | In Progress   |
