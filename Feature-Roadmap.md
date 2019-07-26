@@ -43,7 +43,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [F100] CameraView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4084) | In Progress |
 | [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5349) | In Progress |
 | [F100] GIF Animation Support | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/2202)  | In Progress   |
-| [Enhancement] Convert all default image handling in Android over to using Glide | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3577) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/2202) | In Progress |
+| [Enhancement] Convert all default image handling in Android over to using Glide | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3577) | In Progress |
 | [F100] Floating Action Buttons | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1714) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3295) | In Progress |
 
 
