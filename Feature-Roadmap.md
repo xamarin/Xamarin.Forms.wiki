@@ -54,7 +54,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [F100] Allow overriding theme capitalization settings in Android | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1676) | Proposed |
 | [F100] Rounded Corners       | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Proposed   |
 | [F100] Bordered Views        | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1695) | Proposed   |
-| Gradients/Brushes            |     Spec needed                                                         | Proposed   |
+| Gradients/Brushes            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/7293)                                                   | Proposed   |
 | [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
 | [F100] Transparent Navigation Bar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1698)                                                                              | Proposed    |
 | [F100] Improved Lifecycle Events  | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2210) ~~[Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3214)~~ [Branch](https://github.com/xamarin/Xamarin.Forms/tree/fix_gh2210)| In Progress |
