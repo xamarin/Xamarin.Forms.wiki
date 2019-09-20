@@ -14,15 +14,14 @@ Microsoft fully supports Xamarin.Forms core features which includes data binding
 | Tizen                | [Report](https://github.com/rookiejava/forms-tizen-progress)        | Third Party - Samsung |
 | UWP                  | Stable        | Microsoft             |
 | WPF                  | [Report](https://github.com/mohachouch/forms-wpf-progress/blob/master/Status.md) | Community             |
-| Web / WebAssembly                  | Community | Ooui - [GitHub](https://github.com/praeclarum/Ooui)             |
-| Web / WebAssembly                  | Community | Uno Platform - [GitHub](https://github.com/unoplatform/Uno.Xamarin.Forms.Platform)             |
+| Web / WebAssembly                  | | Ooui - [GitHub](https://github.com/praeclarum/Ooui)             |
+| Web / WebAssembly                  | | Uno Platform - [GitHub](https://github.com/unoplatform/Uno.Xamarin.Forms.Platform)             |
 
 
 ## Status
 
 **Early Preview** - these platforms are early in the development cycle and made available for feedback on their viability and usefulness. Reported issues are treated as feedback.<br/>
 **Preview** - these platforms are in some stage of development and reported issues will be addressed as time allows.<br/>
-**Community** - check with the maintainer of the project.
 **Stable** - these platforms are fully supported and reported issues get priority attention.
 
 
