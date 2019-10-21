@@ -4,29 +4,10 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 4.1.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/31)
+Xamarin.Forms 4.2.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/31)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
-
-
-## **4.1.0 (June/July 2019)**
-| **Feature**                       | **Description**                                                                                                                   | **Status**  |
-| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| [F100] Checkbox                   | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1728)  [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/4369) | Completed |
-
-
-
-## **4.2.0 (August/September 2019)**
-| **Feature**                       | **Description**                                                                                                                           | **Status**  |
-| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| CollectionView     (preview)               | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)    [Project](https://github.com/xamarin/Xamarin.Forms/projects/41)       | In Progress |
-| [Spec] CarouselView (preview) | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Project](https://github.com/xamarin/Xamarin.Forms/projects/42) | In Progress |
-| FontImage Markup Extension for FontImageSource | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6398) | Completed |
-| Switch ThumbColor | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6312) | Completed |
-| Color.ToHex() | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6272) | Completed |
-| [Shell] Set background image for flyout item | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6116) | Completed |
-
 
 ## **4.3.0 (September/October 2019)**
 
@@ -43,13 +24,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| [Spec] CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Project](https://github.com/xamarin/Xamarin.Forms/projects/42) | In Progress |
+| CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Project](https://github.com/xamarin/Xamarin.Forms/projects/42) | In Progress |
 | Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| In Progress |
-| [F100] Rounded Corners       | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1754) | Proposed   |
-| [F100] Bordered Views        | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1695) | Proposed   |
-| [F100] Gradients/Brushes            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/7293)                                                   | Proposed   |
-| [F100] Shadows            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/7744)                                                   | Proposed   |
-
 
 ## **4.5.0 (January/February 2020)**
 
