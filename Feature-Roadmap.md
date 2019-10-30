@@ -15,7 +15,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | ---------------------------- | ------------------------------------------------------------ | ---------- |
 | [F100] Add support for RelativeSource binding | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3847) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4375) | Completed |
 | [F100] Letter spacing | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4855) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5167) | Completed |
-| CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)    [Project](https://github.com/xamarin/Xamarin.Forms/projects/41)       | In Progress |
+| CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)    [Project](https://github.com/xamarin/Xamarin.Forms/projects/41)       | Completed |
 | [F100] Make Label display HTML from a string | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4504) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4527) | Completed |
 
 ## **4.4.0 (November/December 2019)**
@@ -24,7 +24,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Project](https://github.com/xamarin/Xamarin.Forms/projects/42) | In Progress |
 | Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| In Progress |
-| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/8144) | In Progress |
+| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/8144) | In Review |
 
 ## **4.5.0 (January/February 2020)**
 
