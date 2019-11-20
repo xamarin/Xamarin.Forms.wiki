@@ -22,24 +22,17 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Project](https://github.com/xamarin/Xamarin.Forms/projects/42) | In Progress |
-| Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| In Progress |
-| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/8144) | In Review |
+| CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Project](https://github.com/xamarin/Xamarin.Forms/projects/42) | Completed |
+| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8144) | In Review |
+| [F100] GIF Animation Support | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/7330)  | In Progress   |
 
 ## **4.5.0 (January/February 2020)**
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| [F100] MediaElement/MediaPlayer | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1692) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3482) | In Progress |
-| [F100] CameraView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1730) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4084) | In Progress |
+| Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| In Progress |
 | [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5349) | In Progress |
-| [F100] GIF Animation Support | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/2202)  | In Progress   |
-| [Enhancement] Convert all default image handling in Android over to using Glide | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3577) | In Progress |
-| [F100] Floating Action Buttons | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1714) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/3295) | In Progress |
-| [F100] Allow overriding theme capitalization settings in Android | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1676) | Proposed |
 | [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
-| [F100] Transparent Navigation Bar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1698)                                                                              | Proposed    |
-| [F100] Improved Lifecycle Events  | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2210) ~~[Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3214)~~ [Branch](https://github.com/xamarin/Xamarin.Forms/tree/fix_gh2210)| In Progress |
 | [Spec] Shell Flyout Content Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293) | Proposed |
 | [Spec]  Shell Flyout Footer Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6292) | Proposed |
 | [Shell] Specify transitions | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4770) | Proposed |
@@ -48,7 +41,6 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | Shell TitleView                   | Template level control of the entire experience.                                         | Proposed    |
 | Shell Top Tab Template            | Spec Needed                                                                                                                               | Proposed    |
 | Shell Bottom Tab Template         | Need full control of styling individual tabs (center raised for example) Spec Needed                                                      | Proposed    |
-
 
 
 
