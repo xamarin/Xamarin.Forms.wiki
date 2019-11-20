@@ -1,5 +1,7 @@
 General Info
 ========
+- [What's New](https://docs.microsoft.com/en-us/xamarin/whats-new/)
+- [Documentation](https://docs.microsoft.com/xamarin/xamarin-forms/)
 - [Feature Roadmap](https://github.com/xamarin/Xamarin.Forms/wiki/Feature-Roadmap)
 - [How to Build Xamarin.Forms NuGet](https://github.com/xamarin/Xamarin.Forms/wiki/How-to-Build-Xamarin.Forms-NuGet)
 - [How to Contribute](https://github.com/xamarin/Xamarin.Forms/blob/master/.github/CONTRIBUTING.md)
