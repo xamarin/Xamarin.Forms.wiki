@@ -4,7 +4,7 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 4.3.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/39)
+Xamarin.Forms 4.4.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/44)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
@@ -23,14 +23,14 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Project](https://github.com/xamarin/Xamarin.Forms/projects/42) | Completed |
-| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8144) | Completed |
 | [F100] GIF Animation Support | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/7330)  | Completed   |
 
 ## **4.5.0 (January/February 2020)**
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| In Progress |
+| Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| Completed |
+| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8144) | Completed |
 | [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5349) | In Progress |
 | [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
 | [Spec] Shell Flyout Content Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293) | Proposed |
