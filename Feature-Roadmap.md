@@ -38,10 +38,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [Shell] Specify transitions | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4770) | Proposed |
 | [Spec]  Transitions Api | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed |
 | [Shell] Segue navigation | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4594) | Proposed |
-| Shell TitleView                   | Template level control of the entire experience.                                         | Proposed    |
-| Shell Top Tab Template            | Spec Needed                                                                                                                               | Proposed    |
-| Shell Bottom Tab Template         | Need full control of styling individual tabs (center raised for example) Spec Needed                                                      | Proposed    |
-
+| Shell TitleView                   | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/9107)                                         | Proposed    |
+| ShellItem/MenuItem Template            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4509)                                                                                                                                | Proposed    |
 
 
 ## Status Legend
