@@ -9,22 +9,6 @@ Xamarin.Forms 4.4.0 is the current stable release. [Project Board](https://githu
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
-## **4.3.0 (September/October 2019)**
-
-| **Feature**                  | **Description**                                              | **Status** |
-| ---------------------------- | ------------------------------------------------------------ | ---------- |
-| [F100] Add support for RelativeSource binding | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3847) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4375) | Completed |
-| [F100] Letter spacing | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4855) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5167) | Completed |
-| CollectionView                    | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/3172)    [Project](https://github.com/xamarin/Xamarin.Forms/projects/41)       | Completed |
-| [F100] Make Label display HTML from a string | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4504) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/4527) | Completed |
-
-## **4.4.0 (November/December 2019)**
-
-| **Feature**                            | **Description**                                              | **Status** |
-| -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| CarouselView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4996) [Project](https://github.com/xamarin/Xamarin.Forms/projects/42) | Completed |
-| [F100] GIF Animation Support | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/1704) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/7330)  | Completed   |
-
 ## **4.5.0 (January/February 2020)**
 
 | **Feature**                            | **Description**                                              | **Status** |
