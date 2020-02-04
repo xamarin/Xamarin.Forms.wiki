@@ -15,9 +15,26 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| Completed |
 | [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8144) | Completed |
-| [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5349) | In Progress |
 
 ## **4.6.0 (March/April 2020)**
+
+| **Feature**                            | **Description**                                              | **Status** |
+| -------------------------------------- | ------------------------------------------------------------ | ---------- |
+| TwoPaneView | [Spec](https://docs.microsoft.com/en-us/uwp/api/microsoft.ui.xaml.controls.twopaneview?view=winui-2.3) | In Progress |
+| AdaptiveTriggers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9422) | In Progress |
+| MediaElement | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | Completed |
+| [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | In Progress |
+| Expander | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9044) | In Progress |
+
+## **4.7.0 (May/June 2020)**
+
+| **Feature**                            | **Description**                                              | **Status** |
+| -------------------------------------- | ------------------------------------------------------------ | ---------- |
+| Shapes | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9218) | In Progress |
+| Paths | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9264) | In Progress |
+| Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | In Progress |
+
+## **4.8.0 (July/August 2020)**
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
@@ -30,7 +47,15 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | Shell TitleView                   | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/9107)                                         | Proposed    |
 | ShellItem/MenuItem Template            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4509)                                                                                                                                | Proposed    |
 
+## **Additional and Ongoing**
 
+* Contributor PR review
+* Android startup and runtime performance
+* Hot Reload support
+* .NET 5 readiness
+* Shell on UWP
+* Accessibility
+ 
 ## Status Legend
 |  |  |
 | --------------- | ----------------------------------------------------------------------------------------------------- |
