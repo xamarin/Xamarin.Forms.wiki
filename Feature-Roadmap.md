@@ -25,6 +25,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | MediaElement | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | Completed |
 | RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | In Progress |
 | Expander | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9044) | In Progress |
+| C# UI Helpers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8342) | In Progress |
+| Dark Mode Enhancements | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/7304) | Planned |
 
 ## **4.7.0 (May/June 2020)**
 
