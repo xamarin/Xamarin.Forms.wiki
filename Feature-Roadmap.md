@@ -14,7 +14,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| Completed |
-| [F100] Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8144) | Completed |
+| Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8144) | Completed |
 
 ## **4.6.0 (March/April 2020)**
 
@@ -23,7 +23,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | TwoPaneView | [Spec](https://docs.microsoft.com/en-us/uwp/api/microsoft.ui.xaml.controls.twopaneview?view=winui-2.3) | In Progress |
 | AdaptiveTriggers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9422) | In Progress |
 | MediaElement | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | Completed |
-| [F100] RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | In Progress |
+| RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | In Progress |
 | Expander | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9044) | In Progress |
 
 ## **4.7.0 (May/June 2020)**
