@@ -15,16 +15,16 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8144) | Completed |
 | Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| Completed |
+| MediaElement | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | Completed |
+| AdaptiveTriggers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9422) | In Progress |
 
 ## **4.6.0 (March/April 2020)**
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| AdaptiveTriggers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9422) | In Progress |
 | C# UI Helpers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8342) | In Progress |
 | Dark Mode Enhancements | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/7304) | Planned |
 | Expander | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9044) | In Progress |
-| MediaElement | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | Completed |
 | RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | In Progress |
 | TwoPaneView | [Spec](https://docs.microsoft.com/en-us/uwp/api/microsoft.ui.xaml.controls.twopaneview?view=winui-2.3) | In Progress |
 
