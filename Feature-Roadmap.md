@@ -17,6 +17,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| Completed |
 | MediaElement | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | Completed |
 | AdaptiveTriggers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9422) | Completed |
+| TwoPaneView | [Spec](https://docs.microsoft.com/en-us/uwp/api/microsoft.ui.xaml.controls.twopaneview?view=winui-2.3) | Completed |
 
 ## **4.6.0 (March/April 2020)**
 
@@ -25,8 +26,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | C# UI Helpers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8342) | In Progress |
 | Dark Mode Enhancements | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/7304) | Planned |
 | Expander | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9044) | In Progress |
-| RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | In Progress |
-| TwoPaneView | [Spec](https://docs.microsoft.com/en-us/uwp/api/microsoft.ui.xaml.controls.twopaneview?view=winui-2.3) | In Progress |
+| RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | Completed |
+
 
 ## **4.7.0 (May/June 2020)**
 
