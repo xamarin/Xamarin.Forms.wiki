@@ -23,8 +23,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| C# UI Helpers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8342) | In Progress |
-| Dark Mode Enhancements | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/9804) | Planned |
+| C# UI Helpers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8342) | Completed |
+| Dark Mode Enhancements | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/9804) | In Progress |
 | Expander | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9044) | In Progress |
 | RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | Completed |
 
