@@ -4,7 +4,7 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 4.6.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/48)
+Xamarin.Forms 4.6.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/55)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
