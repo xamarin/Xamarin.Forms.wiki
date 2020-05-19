@@ -4,40 +4,44 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 4.5.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/48)
+Xamarin.Forms 4.6.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/48)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
-## **4.5.0 (January/February 2020)**
-
-| **Feature**                            | **Description**                                              | **Status** |
-| -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| Add "Target" support to VisualStateManager | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4924) ~[Pull Request](https://github.com/xamarin/Xamarin.Forms/issues/5034)~ [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8144) | Completed |
-| Custom/Embedded fonts | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/6013)| Completed |
-| MediaElement | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/3482) | Completed |
-| AdaptiveTriggers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9422) | Completed |
-| TwoPaneView | [Spec](https://docs.microsoft.com/en-us/uwp/api/microsoft.ui.xaml.controls.twopaneview?view=winui-2.3) | Completed |
-
-## **4.6.0 (March/April 2020)**
-
-| **Feature**                            | **Description**                                              | **Status** |
-| -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| C# UI Helpers | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8342) | Completed |
-| Dark Mode Enhancements | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/9804) | In Progress |
-| Expander | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9044) | Completed |
-| RadioButton | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/2404) [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/8910) | Completed |
-
-
 ## **4.7.0 (May/June 2020)**
+
+| **Feature**                            | **Description**                                              | **Status** |
+| -------------------------------------- | ------------------------------------------------------------ | ---------- |
+| (Preview) Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | In Progress |
+| (Preview) Paths | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9264) | In Progress |
+| (Preview) Shapes | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9218) | In Progress |
+
+## **4.8.0 (July/August 2020)**
+
+| **Feature**                            | **Description**                                              | **Status** |
+| -------------------------------------- | ------------------------------------------------------------ | ---------- |
+| (Preview) TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | In Progress |
+| (Preview) AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | In Progress |
+
+## **5.0.0 (August/September 2020)**
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | In Progress |
 | Paths | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9264) | In Progress |
 | Shapes | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9218) | In Progress |
+| TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | In Progress |
+| AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | In Progress |
 
-## **4.8.0 (July/August 2020)**
+## **Additional and Ongoing**
+
+* Contributor PR review
+* Android startup and runtime performance
+* Hot Reload support
+* .NET 5 readiness
+* Shell on UWP
+* Accessibility
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
@@ -49,15 +53,6 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [Spec] Shell Flyout Content Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293) | Proposed |
 | [Spec]  Shell Flyout Footer Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6292) | Proposed |
 | [Spec]  Transitions Api | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed |
-
-## **Additional and Ongoing**
-
-* Contributor PR review
-* Android startup and runtime performance
-* Hot Reload support
-* .NET 5 readiness
-* Shell on UWP
-* Accessibility
  
 ## Status Legend
 |  |  |
@@ -71,6 +66,3 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 
 ## Have a proposal? 
 Check out [our guide on submitting proposals](https://github.com/xamarin/Xamarin.Forms/blob/master/CONTRIBUTING.md).
-
-## Discussion
-Please join the discussion by [visiting the Roadmap forum thread](https://forums.xamarin.com/discussion/85747/xamarin-forms-feature-roadmap/).
