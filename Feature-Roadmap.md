@@ -46,7 +46,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
-| [Shell] Specify transitions | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4770) | Proposed |
+| [Shell] Specify transitions | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed |
 | [Shell] Segue navigation | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4594) | Proposed |
 | Shell TitleView                   | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/9107)                                         | Proposed    |
 | ShellItem/MenuItem Template            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4509)                                                                                                                                | Proposed    |
