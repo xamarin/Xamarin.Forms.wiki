@@ -49,7 +49,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | [Shell] Specify transitions | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed |
 | [Shell] Segue navigation | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4594) | Proposed |
 | Shell TitleView                   | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/9107)                                         | Proposed    |
-| ShellItem/MenuItem Template            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4509)                                                                                                                                | Done    |
+| ShellItem/MenuItem Template            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4509)                                                                                                                                | Completed    |
 | [Spec] Shell Flyout Content Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293) | Proposed |
 | [Spec]  Shell Flyout Footer Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6292) | Proposed |
 | [Spec]  Transitions Api | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed |
