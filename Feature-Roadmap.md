@@ -16,7 +16,7 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | (Preview) Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | In Progress |
 | (Preview) Paths | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9264) | In Progress |
 | (Preview) Shapes | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9218) | In Progress |
-
+| Grid Col/Row TypeConverter | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/10648) | In Progress |
 ## **4.8.0 (July/August 2020)**
 
 | **Feature**                            | **Description**                                              | **Status** |
