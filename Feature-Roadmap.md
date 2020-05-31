@@ -38,6 +38,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 
 From September 2020 onward, feature work will be planned on [dotnet/maui](https://github.com/dotnet/maui). Please engage on .NET MAUI [proposals](https://github.com/dotnet/maui/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal-open).
 
+Resolved issues will be sync'd between this repository and [dotnet/maui](https://github.com/dotnet/maui) with a combination of automation and manual implementation.
+
 ## **Additional and Ongoing**
 
 * Contributor PR review
