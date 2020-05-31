@@ -34,26 +34,19 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | In Progress |
 | AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | In Progress |
 
+##  Transition to [.NET MAUI](https://github.com/dotnet/maui)
+
+From September 2020 onward, feature work will be planned on [dotnet/maui](https://github.com/dotnet/maui). Please engage on .NET MAUI [proposals](https://github.com/dotnet/maui/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal-open).
+
 ## **Additional and Ongoing**
 
 * Contributor PR review
 * Android startup and runtime performance
 * Hot Reload support
-* .NET 5 readiness
+* .NET 6 readiness
 * Shell on UWP
 * Accessibility
 
-| **Feature**                            | **Description**                                              | **Status** |
-| -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| [Material] Add attached properties for Material specific attributes | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/5005) | Proposed |
-| [Shell] Specify transitions | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed |
-| [Shell] Segue navigation | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4594) | Proposed |
-| Shell TitleView                   | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/9107)                                         | Proposed    |
-| ShellItem/MenuItem Template            | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/4509)                                                                                                                                | Completed    |
-| [Spec] Shell Flyout Content Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6293) | Proposed |
-| [Spec]  Shell Flyout Footer Template | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6292) | Proposed |
-| [Spec]  Transitions Api | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/6033) | Proposed |
- 
 ## Status Legend
 |  |  |
 | --------------- | ----------------------------------------------------------------------------------------------------- |
@@ -63,6 +56,3 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | **In Review**   | Primary development work has been completed and is currently being reviewed, but has not been merged. |
 | **Completed**   | The work has finished, approved in review, merged and available on our Nightly feed.                  |
 | **Cut** | This work has been removed from the release plan. It may be considered for a future release. | 
-
-## Have a proposal? 
-Check out [our guide on submitting proposals](https://github.com/xamarin/Xamarin.Forms/blob/master/CONTRIBUTING.md).
