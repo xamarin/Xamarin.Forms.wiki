@@ -4,25 +4,21 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 4.6.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/55)
+Xamarin.Forms 4.7.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/69)
+[Release notes](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/release-notes/4.7/4.7.0)
 
 ## Release Timing
 We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
 
-## **4.7.0 (May/June 2020)**
+## **4.8.0 (July/August 2020)**
+
+The primary focus of this release is stabilizing the current features, moving experimental features to stable, and finishing the Gradient brush support.
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
 | (Preview) Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | In Progress |
-| (Preview) Paths | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9264) | In Progress |
-| (Preview) Shapes | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9218) | In Progress |
-| Grid Col/Row TypeConverter | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/10648) | Completed |
-## **4.8.0 (July/August 2020)**
-
-| **Feature**                            | **Description**                                              | **Status** |
-| -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| (Preview) TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | In Progress |
-| (Preview) AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | In Progress |
+| (Preview) TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | Cut |
+| (Preview) AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | Cut |
 
 ## **5.0.0 (August/September 2020)**
 
@@ -31,8 +27,8 @@ We are now working on a 6 week release cycle and as appropriate will align relea
 | Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | In Progress |
 | Paths | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9264) | In Progress |
 | Shapes | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9218) | In Progress |
-| TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | In Progress |
-| AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | In Progress |
+| TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | Cut |
+| AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | Cut |
 
 ##  Transition to [.NET MAUI](https://github.com/dotnet/maui)
 
