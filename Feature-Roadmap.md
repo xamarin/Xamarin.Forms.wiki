@@ -8,8 +8,15 @@ Xamarin.Forms 4.7.0 is the current stable release. [Project Board](https://githu
 
 [Release notes](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/release-notes/4.7/4.7.0)
 
-## Release Timing
-We are now working on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
+##  Transition to [.NET MAUI](https://github.com/dotnet/maui)
+
+### July 15, 2020 Pull Request Policy Changes
+
+As noted below, Xamarin.Forms 5.0 is due out at the end of September. At that time we will re-sync [dotnet/maui](https://github.com/dotnet/maui) and work on preparing our first preview release of .NET MAUI. In order to be considered for release by or before Xamarin.Forms 5.0, feature pull requests should be **submitted for review by July 15**.
+
+After July 15, any new feature pull requests should be targeted to [dotnet/maui](https://github.com/dotnet/maui), keeping in mind the bulk of the renderer refactoring will happen after Xamarin.Forms 5.0.
+
+Pull requests to fix issues will continue to be reviewed through November 2022, and sync'd with [dotnet/maui](https://github.com/dotnet/maui) using a combination of automation and manual implementation.
 
 ## **4.8.0 (July/August 2020)**
 
@@ -31,11 +38,6 @@ The primary focus of this release is stabilizing the current features, moving ex
 | TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | Cut |
 | AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | Cut |
 
-##  Transition to [.NET MAUI](https://github.com/dotnet/maui)
-
-From September 2020 onward, feature work will be planned on [dotnet/maui](https://github.com/dotnet/maui). Please engage on .NET MAUI [proposals](https://github.com/dotnet/maui/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal-open).
-
-Resolved issues will be sync'd between this repository and [dotnet/maui](https://github.com/dotnet/maui) with a combination of automation and manual implementation.
 
 ## **Additional and Ongoing**
 
@@ -55,3 +57,7 @@ Resolved issues will be sync'd between this repository and [dotnet/maui](https:/
 | **In Review**   | Primary development work has been completed and is currently being reviewed, but has not been merged. |
 | **Completed**   | The work has finished, approved in review, merged and available on our Nightly feed.                  |
 | **Cut** | This work has been removed from the release plan. It may be considered for a future release. | 
+
+## Release Timing
+
+Xamarin.Forms ships on a 6 week release cycle and as appropriate will align releases with Visual Studio in order to preserve the best experience when updating your environment.
