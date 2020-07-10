@@ -18,6 +18,8 @@ After July 15, any new feature pull requests should be targeted to [dotnet/maui]
 
 Pull requests to fix issues will continue to be reviewed through November 2022, and sync'd with [dotnet/maui](https://github.com/dotnet/maui) using a combination of automation and manual implementation.
 
+> **Have an exception?** These plans and dates are to help us make a smooth transition to release .NET MAUI with .NET 6 in November 2021. If you feel you have a need that should be an exception to this, shoot a message to Program Manager, David Ortinau. [david.ortinau@microsoft.com](mailto:david.ortinau@microsoft.com).
+
 ## **4.8.0 (July/August 2020)**
 
 The primary focus of this release is stabilizing the current features, moving experimental features to stable, and finishing the Gradient brush support.
