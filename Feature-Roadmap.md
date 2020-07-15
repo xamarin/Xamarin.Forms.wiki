@@ -12,9 +12,9 @@ Xamarin.Forms 4.7.0 is the current stable release. [Project Board](https://githu
 
 ### July 15, 2020 Pull Request Policy Changes
 
-As noted below, Xamarin.Forms 5.0 is due out at the end of September. At that time we will re-sync [dotnet/maui](https://github.com/dotnet/maui) and work on preparing our first preview release of .NET MAUI. In order to be considered for release by or before Xamarin.Forms 5.0, feature pull requests should be **submitted for review by July 15**.
+As noted below, Xamarin.Forms 5.0 is due out at the end of September. At that time we will re-sync [dotnet/maui](https://github.com/dotnet/maui) and work on preparing our first preview release of .NET MAUI. In order to be considered for release by or before Xamarin.Forms 5.0, **feature pull requests** should be **submitted for review by July 15**.
 
-After July 15, any new feature pull requests should be targeted to [dotnet/maui](https://github.com/dotnet/maui), keeping in mind the bulk of the renderer refactoring will happen after Xamarin.Forms 5.0.
+After July 15, any new feature pull requests may still be submitted to this repository (xamarin/xamarin.forms). We will label those for migration to [dotnet/maui](https://github.com/dotnet/maui). Be aware that the bulk of renderer refactoring will happen after Xamarin.Forms 5.0, so contributions to controls and renderers may require refactoring.
 
 Pull requests to fix issues will continue to be reviewed through November 2022, and sync'd with [dotnet/maui](https://github.com/dotnet/maui) using a combination of automation and manual implementation.
 
