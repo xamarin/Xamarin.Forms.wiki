@@ -26,17 +26,23 @@ The primary focus of this release is stabilizing the current features, moving ex
 
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| (Preview) Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | In Progress |
+| (Preview) Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | Completed |
 | (Preview) TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | Cut |
 | (Preview) AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | Cut |
 
 ## **5.0.0 (August/September 2020)**
 
+Continuing stabilization with a focus on the preview features behind the "experimental" flag.
+
 | **Feature**                            | **Description**                                              | **Status** |
 | -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | In Progress |
-| Paths | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9264) | In Progress |
-| Shapes | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9218) | In Progress |
+| AppTheme / Dark Mode | [Issues](https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aopen+is%3Aissue+label%3A%22t%2Fbug+%3Abug%3A%22+label%3Aa%2Fdarkmode+) | In Progress |
+| CarouselView | [Issues](https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aopen+is%3Aissue+label%3A%22t%2Fbug+%3Abug%3A%22+label%3Aa%2Fcarouselview) | In Progress |
+| Expander | [Issues](https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aopen+is%3Aissue+label%3A%22t%2Fbug+%3Abug%3A%22+label%3Aa%2Fexpander+) | In Progress |
+| Gradient Brush | [Issues](https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aopen+is%3Aissue+label%3Aa%2Fbrushes+label%3A%22t%2Fbug+%3Abug%3A%22) | In Progress |
+| MediaElement | [Issues](https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aopen+is%3Aissue+label%3A%22t%2Fbug+%3Abug%3A%22+label%3Aa%2Fmediaelement+) | In Progress |
+| Shapes & Paths | [Issues](https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aopen+is%3Aissue+label%3Aa%2Fshapes+label%3A%22t%2Fbug+%3Abug%3A%22+) | In Progress |
+| SwipeView | [Issues](https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aopen+is%3Aissue+label%3A%22t%2Fbug+%3Abug%3A%22+label%3Aa%2Fswipeview+) | In Progress |
 | TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | Cut |
 | AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | Cut |
 
