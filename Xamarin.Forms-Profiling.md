@@ -10,7 +10,7 @@ Before doing any profiling with this API, you probably can have a look at what t
     
 But, back to Xamarin.Forms APIs that may be useful in other scenarios...
 
-There are 2 parts to this:
+There are two parts to this:
  - Profiler: https://github.com/xamarin/Xamarin.Forms/blob/main/Xamarin.Forms.Core/Profiler.cs
  - UI: https://github.com/xamarin/Xamarin.Forms/blob/main/Xamarin.Forms.Core/Internals/ProfilePage.cs
 
@@ -105,7 +105,7 @@ One thing would be to push a new page or something. In the constructor:
 this.LoadProfile();
 ```
 
-This will replace bverything in that page with the information with a simple UI.
+This will replace everything in that page with the information with a simple UI.
 
 The information will be in the format:
 
