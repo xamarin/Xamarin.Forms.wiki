@@ -4,9 +4,9 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 > We cannot predict the future and how everything will shake out. Things will change. Timing may be adjusted due to priority changes, in pursuit of quality standards, or any number of other really good reasons that we will strive to proactively and openly communicate.
 
 ## Current Version
-Xamarin.Forms 4.7.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/69)
+Xamarin.Forms 4.8.0 is the current stable release. [Project Board](https://github.com/xamarin/Xamarin.Forms/projects/62)
 
-[Release notes](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/release-notes/4.7/4.7.0)
+[Release notes](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/release-notes/4.8/4.8.0)
 
 ##  Transition to [.NET MAUI](https://github.com/dotnet/maui)
 
@@ -19,16 +19,6 @@ After July 15, any new feature pull requests may still be submitted to this repo
 Pull requests to fix issues will continue to be reviewed through November 2022, and sync'd with [dotnet/maui](https://github.com/dotnet/maui) using a combination of automation and manual implementation.
 
 > **Have an exception?** These plans and dates are to help us make a smooth transition to release .NET MAUI with .NET 6 in November 2021. If you feel you have a need that should be an exception to this, shoot a message to Program Manager, David Ortinau. [david.ortinau@microsoft.com](mailto:david.ortinau@microsoft.com).
-
-## **4.8.0 (July/August 2020)**
-
-The primary focus of this release is stabilizing the current features, moving experimental features to stable, and finishing the Gradient brush support.
-
-| **Feature**                            | **Description**                                              | **Status** |
-| -------------------------------------- | ------------------------------------------------------------ | ---------- |
-| (Preview) Gradient Brush | [Pull Request](https://github.com/xamarin/Xamarin.Forms/pull/9220) | Completed |
-| (Preview) TabView | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10773) | Cut |
-| (Preview) AppBar | [Spec](https://github.com/xamarin/Xamarin.Forms/issues/10774) | Cut |
 
 ## **5.0.0 (August/September 2020)**
 
