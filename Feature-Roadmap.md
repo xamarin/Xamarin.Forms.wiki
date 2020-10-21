@@ -20,7 +20,7 @@ Pull requests to fix issues will continue to be reviewed through November 2022, 
 
 > **Have an exception?** These plans and dates are to help us make a smooth transition to release .NET MAUI with .NET 6 in November 2021. If you feel you have a need that should be an exception to this, shoot a message to Program Manager, David Ortinau. [david.ortinau@microsoft.com](mailto:david.ortinau@microsoft.com).
 
-## **5.0.0 (August/September 2020)**
+## **5.0.0 (October/November 2020)**
 
 Continuing stabilization with a focus on the preview features behind the "experimental" flag.
 
