@@ -9,4 +9,4 @@ We will continue to service Xamarin.Forms 5 through November 2022.
 
 The development of our next major version is underway at [dotnet/maui](https://github.com/dotnet/maui). .NET MAUI will ship with .NET 6, now in preview.
 
-Your existing and new Xamarin.Forms applications will migrate to .NET MAUI with tooling assistance and documentation we will provide later in the .NET 6 preview timeframe.
+Your existing and new Xamarin.Forms applications will migrate to .NET MAUI with tooling assistance and documentation which we will provide later in the .NET 6 preview timeframe.
