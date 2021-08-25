@@ -1,6 +1,6 @@
 ## Pull Requests 🚧
 
-Feed URL: `https://aka.ms/forms-prs`
+Feed URL: `https://aka.ms/forms-prs/index.json`
 
 🚨 The Pull Request feed is automatically built from PRs that are submitted. They may contain untested features, unreviewed fixes, and code which has not been validated. It is important to understand these risks before pulling a package from the feed.
 
