@@ -3,7 +3,9 @@ This roadmap outlines our anticipated major feature releases in addition to prop
 ## Current Version
 Xamarin.Forms 5.0.0 is the current stable release. [Release notes](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/release-notes/)
 
-We will continue to service Xamarin.Forms 5 through November 2022.
+With the [delay of .NET MAUI GA](https://devblogs.microsoft.com/dotnet/update-on-dotnet-maui/), we will also move up the end-of-life date of Xamarin.Forms. When .NET MAUI will be released as stable, Xamarin.Forms will be supported up until 12 months after that. Th exact date is to be announced.
+
+In the meantime, service releases for Xamarin.Forms 5 will happen monthly.
 
 ##  Next Major Version - .NET 6
 
