@@ -12,7 +12,7 @@ Nightly builds enable a closer feedback loop with you, our community, as we stri
 To access the nightly builds, configure a new source in your IDE's NuGet package manager, choose that source when browsing packages, and be sure to check the pre-release option. The nightly source details are:
 
 > **Xamarin.Forms Nightly**<br/>
-> https://aka.ms/xf-ci/index.json
+> https://aka.ms/xf-nightly/index.json
 
 ### Visual Studio
 1. Open the settings panel by going to Tools > NuGet Package Manager > Package Manager Settings
